@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Laptops — Acer Philippines</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="main" style="min-height:100vh;height:auto;">
+        <svg class="acer-bg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+            <rect width="800" height="500" fill="#0a0a0a"/>
+            <g opacity="0.04" stroke="#83bf1e" stroke-width="1" fill="none">
+                <line x1="0" y1="100" x2="800" y2="100"/><line x1="0" y1="250" x2="800" y2="250"/>
+                <line x1="0" y1="400" x2="800" y2="400"/><line x1="100" y1="0" x2="100" y2="500"/>
+                <line x1="300" y1="0" x2="300" y2="500"/><line x1="500" y1="0" x2="500" y2="500"/>
+                <line x1="700" y1="0" x2="700" y2="500"/>
+            </g>
+            <g opacity="0.07" stroke="#83bf1e" stroke-width="14" fill="none">
+                <circle cx="60" cy="60" r="40" stroke-dasharray="160 95"/>
+                <circle cx="740" cy="420" r="40" stroke-dasharray="160 95"/>
+                <circle cx="400" cy="480" r="35" stroke-dasharray="140 80"/>
+            </g>
+            <rect x="0" y="0" width="800" height="80" fill="#83bf1e" opacity="0.03"/>
+        </svg>
+        <div class="green-bar"></div>
+
+        <nav class="navbar">
+            <div class="acer-logo">
+                <div class="acer-icon"><div class="arc-outer"></div><div class="arc-inner"></div></div>
+                <span class="acer-wordmark">acer</span>
+            </div>
+            <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+            <div class="menu" id="menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="laptops.html" class="active">Laptops</a></li>
+                    <li><a href="cart.html">Cart <span class="cart-count" id="nav-cart-count">0</span></a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <div class="page-content">
+            <div class="page-header">
+                <h1 class="page-title">Our <span>Laptops</span></h1>
+                <p class="page-subtitle">Find the perfect Acer laptop for your needs</p>
+            </div>
+
+            <!-- Search bar (laptops page only) -->
+            <div class="laptop-search-wrap">
+                <div class="laptop-search-box">
+                    <ion-icon name="search-outline"></ion-icon>
+                    <input
+                        class="laptop-srch"
+                        type="search"
+                        id="search-input"
+                        placeholder="Search laptops by name..."
+                        oninput="filterLaptops()"
+                    >
+                    <button class="laptop-search-btn" onclick="filterLaptops()">Search</button>
+                </div>
+            </div>
+
+            <!-- Filter tabs -->
+            <div class="filter-tabs">
+                <button class="filter-btn active" onclick="filterByCategory('all', this)">All</button>
+                <button class="filter-btn" onclick="filterByCategory('aspire', this)">Aspire</button>
+                <button class="filter-btn" onclick="filterByCategory('nitro', this)">Nitro (Gaming)</button>
+                <button class="filter-btn" onclick="filterByCategory('swift', this)">Swift</button>
+                <button class="filter-btn" onclick="filterByCategory('predator', this)">Predator</button>
+            </div>
+
+            <!-- Laptop Grid -->
+            <div class="laptop-grid" id="laptop-grid">
+
+                <div class="laptop-card" data-category="aspire" data-name="Acer Aspire 5">
+                    <div class="laptop-img">
+                        <img src="images/aspire5.png" alt="Acer Aspire 5">
+                    </div>
+                    <div class="laptop-info">
+                        <span class="laptop-badge">Aspire</span>
+                        <h3>Acer Aspire 5</h3>
+                        <p>Intel Core i5-1235U · 8GB RAM · 512GB SSD · 15.6" FHD</p>
+                        <div class="laptop-price">₱32,999</div>
+                        <button class="add-to-cart" onclick="addToCart('Acer Aspire 5', 32999, this)">
+                            <ion-icon name="cart-outline"></ion-icon> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="laptop-card" data-category="aspire" data-name="Acer Aspire 3">
+                    <div class="laptop-img">
+                        <img src="images/aspire3.png" alt="Acer Aspire 3">
+                    </div>
+                    <div class="laptop-info">
+                        <span class="laptop-badge">Aspire</span>
+                        <h3>Acer Aspire 3</h3>
+                        <p>AMD Ryzen 5 7520U · 8GB RAM · 256GB SSD · 15.6" FHD</p>
+                        <div class="laptop-price">₱24,999</div>
+                        <button class="add-to-cart" onclick="addToCart('Acer Aspire 3', 24999, this)">
+                            <ion-icon name="cart-outline"></ion-icon> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="laptop-card" data-category="nitro" data-name="Acer Nitro 5">
+                    <div class="laptop-img">
+                        <img src="images/nitro5.png" alt="Acer Nitro 5">
+                    </div>
+                    <div class="laptop-info">
+                        <span class="laptop-badge gaming">Nitro</span>
+                        <h3>Acer Nitro 5</h3>
+                        <p>Intel Core i5-12500H · RTX 3050 · 16GB RAM · 512GB SSD</p>
+                        <div class="laptop-price">₱54,999</div>
+                        <button class="add-to-cart" onclick="addToCart('Acer Nitro 5', 54999, this)">
+                            <ion-icon name="cart-outline"></ion-icon> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="laptop-card" data-category="nitro" data-name="Acer Nitro 16">
+                    <div class="laptop-img">
+                        <img src="images/nitro16.png" alt="Acer Nitro 16">
+                    </div>
+                    <div class="laptop-info">
+                        <span class="laptop-badge gaming">Nitro</span>
+                        <h3>Acer Nitro 16</h3>
+                        <p>AMD Ryzen 7 7745HX · RTX 4060 · 16GB RAM · 1TB SSD</p>
+                        <div class="laptop-price">₱74,999</div>
+                        <button class="add-to-cart" onclick="addToCart('Acer Nitro 16', 74999, this)">
+                            <ion-icon name="cart-outline"></ion-icon> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="laptop-card" data-category="swift" data-name="Acer Swift 3">
+                    <div class="laptop-img">
+                        <img src="images/swift3.png" alt="Acer Swift 3">
+                    </div>
+                    <div class="laptop-info">
+                        <span class="laptop-badge slim">Swift</span>
+                        <h3>Acer Swift 3</h3>
+                        <p>Intel Core i7-1260P · 16GB RAM · 512GB SSD · 14" 2K IPS</p>
+                        <div class="laptop-price">₱49,999</div>
+                        <button class="add-to-cart" onclick="addToCart('Acer Swift 3', 49999, this)">
+                            <ion-icon name="cart-outline"></ion-icon> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="laptop-card" data-category="swift" data-name="Acer Swift Go 14">
+                    <div class="laptop-img">
+                        <img src="images/swiftgo14.png" alt="Acer Swift Go 14">
+                    </div>
+                    <div class="laptop-info">
+                        <span class="laptop-badge slim">Swift</span>
+                        <h3>Acer Swift Go 14</h3>
+                        <p>Intel Core Ultra 5 · 16GB RAM · 512GB SSD · 14" OLED 2.8K</p>
+                        <div class="laptop-price">₱62,999</div>
+                        <button class="add-to-cart" onclick="addToCart('Acer Swift Go 14', 62999, this)">
+                            <ion-icon name="cart-outline"></ion-icon> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="laptop-card" data-category="predator" data-name="Acer Predator Helios 16">
+                    <div class="laptop-img">
+                        <img src="images/helios16.png" alt="Predator Helios 16">
+                    </div>
+                    <div class="laptop-info">
+                        <span class="laptop-badge predator">Predator</span>
+                        <h3>Predator Helios 16</h3>
+                        <p>Intel Core i9-13900HX · RTX 4080 · 32GB RAM · 2TB SSD</p>
+                        <div class="laptop-price">₱139,999</div>
+                        <button class="add-to-cart" onclick="addToCart('Predator Helios 16', 139999, this)">
+                            <ion-icon name="cart-outline"></ion-icon> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="laptop-card" data-category="predator" data-name="Acer Predator Triton 16">
+                    <div class="laptop-img">
+                        <img src="images/triton16.png" alt="Predator Triton 16">
+                    </div>
+                    <div class="laptop-info">
+                        <span class="laptop-badge predator">Predator</span>
+                        <h3>Predator Triton 16</h3>
+                        <p>Intel Core i9-13900H · RTX 4070 · 32GB RAM · 1TB SSD</p>
+                        <div class="laptop-price">₱119,999</div>
+                        <button class="add-to-cart" onclick="addToCart('Predator Triton 16', 119999, this)">
+                            <ion-icon name="cart-outline"></ion-icon> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="laptop-card" data-category="aspire" data-name="Acer Aspire Vero 16">
+                    <div class="laptop-img">
+                        <img src="images/vero16.png" alt="Acer Aspire Vero 16">
+                    </div>
+                    <div class="laptop-info">
+                        <span class="laptop-badge eco">Vero</span>
+                        <h3>Acer Aspire Vero 16</h3>
+                        <p>Intel Core i7-1355U · 16GB RAM · 512GB SSD · Eco-Friendly</p>
+                        <div class="laptop-price">₱56,999</div>
+                        <button class="add-to-cart" onclick="addToCart('Acer Aspire Vero 16', 56999, this)">
+                            <ion-icon name="cart-outline"></ion-icon> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+            <p class="no-results" id="no-results" style="display:none;">No laptops found.</p>
+        </div>
+    </div>
+
+    <!-- Toast notification -->
+    <div class="toast" id="toast">Item added to cart!</div>
+
+    <footer class="footer">
+        <p>&copy; 2025 Acer Philippines. All rights reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+    <script src="cart.js"></script>
+    <script>
+        function toggleMenu() {
+            document.getElementById('menu').classList.toggle('open');
+            document.querySelector('.hamburger').classList.toggle('active');
+        }
+        function filterByCategory(cat, btn) {
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            document.querySelectorAll('.laptop-card').forEach(card => {
+                card.style.display = (cat === 'all' || card.dataset.category === cat) ? 'flex' : 'none';
+            });
+        }
+        function filterLaptops() {
+            const q = document.getElementById('search-input').value.toLowerCase();
+            let found = 0;
+            document.querySelectorAll('.laptop-card').forEach(card => {
+                const name = card.dataset.name.toLowerCase();
+                const show = name.includes(q);
+                card.style.display = show ? 'flex' : 'none';
+                if (show) found++;
+            });
+            document.getElementById('no-results').style.display = found === 0 ? 'block' : 'none';
+        }
+        updateNavCart();
+    </script>
+</body>
+</html>

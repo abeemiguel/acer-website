@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Contact — Acer Philippines</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main" style="min-height:100vh;height:auto;">
+        <svg class="acer-bg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+            <rect width="800" height="500" fill="#0a0a0a"/>
+            <g opacity="0.04" stroke="#83bf1e" stroke-width="1" fill="none">
+                <line x1="0" y1="100" x2="800" y2="100"/><line x1="0" y1="250" x2="800" y2="250"/>
+                <line x1="0" y1="400" x2="800" y2="400"/><line x1="100" y1="0" x2="100" y2="500"/>
+                <line x1="300" y1="0" x2="300" y2="500"/><line x1="500" y1="0" x2="500" y2="500"/>
+                <line x1="700" y1="0" x2="700" y2="500"/>
+            </g>
+            <g opacity="0.07" stroke="#83bf1e" stroke-width="14" fill="none">
+                <circle cx="60" cy="60" r="40" stroke-dasharray="160 95"/>
+                <circle cx="740" cy="420" r="40" stroke-dasharray="160 95"/>
+            </g>
+            <rect x="0" y="0" width="800" height="80" fill="#83bf1e" opacity="0.03"/>
+        </svg>
+        <div class="green-bar"></div>
+
+        <nav class="navbar">
+            <div class="acer-logo">
+                <div class="acer-icon"><div class="arc-outer"></div><div class="arc-inner"></div></div>
+                <span class="acer-wordmark">acer</span>
+            </div>
+            <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+            <div class="menu" id="menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="laptops.html">Laptops</a></li>
+                    <li><a href="cart.html">Cart <span class="cart-count" id="nav-cart-count">0</span></a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </div>
+            
+        </nav>
+
+        <div class="page-content">
+            <div class="page-header">
+                <h1 class="page-title">Contact <span>Us</span></h1>
+                <p class="page-subtitle">We'd love to hear from you</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p style="color:rgba(255,255,255,0.65);margin-bottom:25px;line-height:1.7;">Have a question about a product, need support, or want to place a bulk order? Reach out to us through any of the channels below.</p>
+
+                    <div class="contact-item">
+                        <ion-icon name="mail-outline"></ion-icon>
+                        <div>
+                            <strong>Email</strong>
+                            <p>support@acer.com</p>
+                            <p>philippines@acer.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <ion-icon name="call-outline"></ion-icon>
+                        <div>
+                            <strong>Phone</strong>
+                            <p>+63 2 8888-9999</p>
+                            <p>1-800-10-ACER (Toll-free)</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <ion-icon name="location-outline"></ion-icon>
+                        <div>
+                            <strong>Address</strong>
+                            <p>Acer Philippines, Inc.</p>
+                            <p>8F Cyber One Bldg., Eastwood City, Libis, Quezon City</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <ion-icon name="time-outline"></ion-icon>
+                        <div>
+                            <strong>Support Hours</strong>
+                            <p>Monday – Friday: 8:00 AM – 6:00 PM</p>
+                            <p>Saturday: 9:00 AM – 3:00 PM</p>
+                        </div>
+                    </div>
+
+                    <!-- Social Media -->
+                    <h3 style="margin-top:30px;margin-bottom:15px;">Follow Us</h3>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/AcerPhilippines" target="_blank" class="social-btn facebook">
+                            <ion-icon name="logo-facebook"></ion-icon>
+                            <span>Acer Philippines</span>
+                        </a>
+                        <a href="https://www.instagram.com/acerphilippines" target="_blank" class="social-btn instagram">
+                            <ion-icon name="logo-instagram"></ion-icon>
+                            <span>@acerphilippines</span>
+                        </a>
+                        <a href="https://twitter.com/AcerPH" target="_blank" class="social-btn twitter">
+                            <ion-icon name="logo-twitter"></ion-icon>
+                            <span>@AcerPH</span>
+                        </a>
+                        <a href="https://www.youtube.com/@AcerPH" target="_blank" class="social-btn youtube">
+                            <ion-icon name="logo-youtube"></ion-icon>
+                            <span>Acer PH</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-box">
+                    <h3>Send a Message</h3>
+                    <input type="text" id="c-name" placeholder="Your Name">
+                    <input type="email" id="c-email" placeholder="Your Email">
+                    <input type="text" id="c-subject" placeholder="Subject">
+                    <textarea id="c-message" placeholder="Your message..." rows="5"></textarea>
+                    <button class="btnn" onclick="sendMessage()">Send Message</button>
+                    <p class="sent-msg" id="sent-msg" style="display:none;color:#83bf1e;margin-top:12px;text-align:center;">✅ Message sent! We'll get back to you soon.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 Acer Philippines. All rights reserved. &nbsp;|&nbsp;
+        <a href="https://www.facebook.com/AcerPhilippines" target="_blank" style="color:#83bf1e;">Facebook</a> &nbsp;|&nbsp;
+        <a href="https://www.instagram.com/acerphilippines" target="_blank" style="color:#83bf1e;">Instagram</a> &nbsp;|&nbsp;
+        <a href="mailto:support@acer.com" style="color:#83bf1e;">support@acer.com</a>
+        </p>
+    </footer>
+
+    <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+    <script src="cart.js"></script>
+    <script>
+        function toggleMenu() {
+            document.getElementById('menu').classList.toggle('open');
+            document.querySelector('.hamburger').classList.toggle('active');
+        }
+        function sendMessage() {
+            const name = document.getElementById('c-name').value;
+            const email = document.getElementById('c-email').value;
+            const subject = document.getElementById('c-subject').value;
+            const msg = document.getElementById('c-message').value;
+            if (!name || !email || !subject || !msg) { alert('Please fill in all fields.'); return; }
+            document.getElementById('sent-msg').style.display = 'block';
+            document.getElementById('c-name').value = '';
+            document.getElementById('c-email').value = '';
+            document.getElementById('c-subject').value = '';
+            document.getElementById('c-message').value = '';
+        }
+        updateNavCart();
+    </script>
+</body>
+</html>

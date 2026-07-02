@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>About — Acer Philippines</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main" style="min-height:100vh;height:auto;">
+        <svg class="acer-bg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+            <rect width="800" height="500" fill="#0a0a0a"/>
+            <g opacity="0.04" stroke="#83bf1e" stroke-width="1" fill="none">
+                <line x1="0" y1="100" x2="800" y2="100"/><line x1="0" y1="250" x2="800" y2="250"/>
+                <line x1="0" y1="400" x2="800" y2="400"/><line x1="100" y1="0" x2="100" y2="500"/>
+                <line x1="300" y1="0" x2="300" y2="500"/><line x1="500" y1="0" x2="500" y2="500"/>
+                <line x1="700" y1="0" x2="700" y2="500"/>
+            </g>
+            <g opacity="0.07" stroke="#83bf1e" stroke-width="18" fill="none">
+                <circle cx="60" cy="60" r="50" stroke-dasharray="200 115"/>
+                <circle cx="60" cy="60" r="26" stroke-dasharray="100 65"/>
+                <circle cx="740" cy="420" r="50" stroke-dasharray="200 115"/>
+                <circle cx="740" cy="420" r="26" stroke-dasharray="100 65"/>
+            </g>
+            <rect x="0" y="0" width="800" height="80" fill="#83bf1e" opacity="0.03"/>
+        </svg>
+        <div class="green-bar"></div>
+
+        <nav class="navbar">
+            <div class="acer-logo">
+                <div class="acer-icon"><div class="arc-outer"></div><div class="arc-inner"></div></div>
+                <span class="acer-wordmark">acer</span>
+            </div>
+            <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+            <div class="menu" id="menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="laptops.html">Laptops</a></li>
+                    <li><a href="cart.html">Cart <span class="cart-count" id="nav-cart-count">0</span></a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                </ul>
+            </div>
+            
+        </nav>
+
+        <!-- ABOUT CONTENT -->
+        <div class="page-content">
+            <div class="page-header">
+                <h1 class="page-title">About <span>Acer</span></h1>
+                <p class="page-subtitle">Empowering people through technology since 1976</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card">
+                    <ion-icon name="business-outline"></ion-icon>
+                    <h3>Our Company</h3>
+                    <p>Founded in 1976 in Taiwan, Acer is one of the world's largest PC and laptop manufacturers. With a presence in over 160 countries, Acer serves millions of customers with innovative technology solutions ranging from laptops and desktops to monitors, projectors, and cloud services.</p>
+                </div>
+                <div class="about-card">
+                    <ion-icon name="eye-outline"></ion-icon>
+                    <h3>Our Vision</h3>
+                    <p>Acer's vision is to break the barriers between people and technology. We believe technology should empower everyone — from students and gamers to professionals and creatives — to achieve more, faster, and smarter.</p>
+                </div>
+                <div class="about-card">
+                    <ion-icon name="heart-outline"></ion-icon>
+                    <h3>Our Mission</h3>
+                    <p>We are committed to delivering cutting-edge, reliable, and sustainable products that make everyday life easier. Acer invests in research and development to push the boundaries of what's possible in computing.</p>
+                </div>
+                <div class="about-card">
+                    <ion-icon name="leaf-outline"></ion-icon>
+                    <h3>Sustainability</h3>
+                    <p>Acer is committed to a greener future. Our Vero line of eco-friendly products uses recycled materials, and we aim to reduce our carbon footprint across our entire supply chain by 2035.</p>
+                </div>
+            </div>
+
+            <div class="stats-strip">
+                <div class="stat">
+                    <h2>1976</h2>
+                    <p>Year Founded</p>
+                </div>
+                <div class="stat">
+                    <h2>160+</h2>
+                    <p>Countries</p>
+                </div>
+                <div class="stat">
+                    <h2>7,000+</h2>
+                    <p>Employees</p>
+                </div>
+                <div class="stat">
+                    <h2>#5</h2>
+                    <p>Global PC Brand</p>
+                </div>
+            </div>
+
+            <div class="about-story">
+                <h2>Our Story</h2>
+                <p>Acer was founded by Stan Shih and his wife Carolyn Yeh, along with a group of five others, as Multitech International in 1976. The company was renamed Acer in 1987. Over the decades, Acer has grown from a small distributor of electronic parts to a global tech powerhouse.</p>
+                <p style="margin-top:15px;">In the Philippines, Acer has been a trusted technology partner for students, businesses, and gamers alike. Our local service centers, nationwide retail presence, and dedicated support team ensure that every Filipino gets the most out of their Acer device.</p>
+                <a href="laptops.html"><button class="order" style="margin-top:25px;">Browse Our Laptops</button></a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 Acer Philippines. All rights reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+    <script src="cart.js"></script>
+    <script>
+        function toggleMenu() {
+            document.getElementById('menu').classList.toggle('open');
+            document.querySelector('.hamburger').classList.toggle('active');
+        }
+        updateNavCart();
+    </script>
+</body>
+</html>

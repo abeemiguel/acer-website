@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Acer Philippines</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+        <svg class="acer-bg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+            <rect width="800" height="500" fill="#0a0a0a"/>
+            <g opacity="0.04" stroke="#83bf1e" stroke-width="1" fill="none">
+                <line x1="0" y1="100" x2="800" y2="100"/>
+                <line x1="0" y1="250" x2="800" y2="250"/>
+                <line x1="0" y1="400" x2="800" y2="400"/>
+                <line x1="100" y1="0" x2="100" y2="500"/>
+                <line x1="300" y1="0" x2="300" y2="500"/>
+                <line x1="500" y1="0" x2="500" y2="500"/>
+                <line x1="700" y1="0" x2="700" y2="500"/>
+            </g>
+            <g opacity="0.07" stroke="#83bf1e" stroke-width="18" fill="none">
+                <circle cx="60" cy="60" r="50" stroke-dasharray="200 115"/>
+                <circle cx="60" cy="60" r="26" stroke-dasharray="100 65"/>
+                <circle cx="220" cy="380" r="50" stroke-dasharray="200 115"/>
+                <circle cx="220" cy="380" r="26" stroke-dasharray="100 65"/>
+                <circle cx="580" cy="60" r="50" stroke-dasharray="200 115"/>
+                <circle cx="580" cy="60" r="26" stroke-dasharray="100 65"/>
+                <circle cx="740" cy="420" r="50" stroke-dasharray="200 115"/>
+                <circle cx="740" cy="420" r="26" stroke-dasharray="100 65"/>
+                <circle cx="400" cy="480" r="50" stroke-dasharray="200 115"/>
+                <circle cx="400" cy="480" r="26" stroke-dasharray="100 65"/>
+                <circle cx="140" cy="230" r="30" stroke-dasharray="120 75" stroke-width="10"/>
+                <circle cx="660" cy="260" r="30" stroke-dasharray="120 75" stroke-width="10"/>
+            </g>
+            <g opacity="0.18" fill="#83bf1e">
+                <circle cx="60" cy="60" r="3"/>
+                <circle cx="220" cy="380" r="3"/>
+                <circle cx="580" cy="60" r="3"/>
+                <circle cx="740" cy="420" r="3"/>
+            </g>
+            <rect x="0" y="380" width="800" height="120" fill="#83bf1e" opacity="0.04"/>
+            <rect x="0" y="0" width="800" height="80" fill="#83bf1e" opacity="0.03"/>
+        </svg>
+        <div class="green-bar"></div>
+
+        <!-- NAVBAR -->
+        <nav class="navbar">
+            <div class="acer-logo">
+                <span class="acer-wordmark">acer</span>
+            </div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </div>
+            <div class="menu" id="menu">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="laptops.html">Laptops</a></li>
+                    <li><a href="cart.html">Cart <span class="cart-count" id="nav-cart-count">0</span></a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </div>
+            
+        </nav>
+
+        <!-- HERO -->
+        <div class="content">
+            <div class="hero-text">
+                <h1>acer</h1>
+                <p class="tagline">Explore Beyond Limits</p>
+                <p class="par">Discover the latest Acer laptops built for performance, creativity, and everyday life. Powerful machines designed to keep up with you — wherever you go.</p>
+                <div class="hero-btns">
+                    <a href="laptops.html"><button class="order">SHOP LAPTOPS</button></a>
+                    <a href="about.html"><button class="order outline">LEARN MORE</button></a>
+                </div>
+            </div>
+
+            <div class="form">
+                <h2>Login Here</h2>
+                <input type="email" placeholder="Enter Your Email">
+                <input type="password" placeholder="Enter Your Password">
+                <button class="btnn" onclick="handleLogin()">Login</button>
+                <p class="link">Don't have an account?<br><a href="#">Sign up here</a></p>
+                <p class="loginwith">Log in with</p>
+                <div class="icon">
+                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-google"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-microsoft"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-apple"></ion-icon></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- FEATURES STRIP -->
+        <div class="features">
+            <div class="feature-item">
+                <ion-icon name="rocket-outline"></ion-icon>
+                <h3>High Performance</h3>
+                <p>Latest Intel & AMD processors</p>
+            </div>
+            <div class="feature-item">
+                <ion-icon name="shield-checkmark-outline"></ion-icon>
+                <h3>2-Year Warranty</h3>
+                <p>Every laptop covered</p>
+            </div>
+            <div class="feature-item">
+                <ion-icon name="car-outline"></ion-icon>
+                <h3>Free Delivery</h3>
+                <p>Nationwide shipping</p>
+            </div>
+            <div class="feature-item">
+                <ion-icon name="headset-outline"></ion-icon>
+                <h3>24/7 Support</h3>
+                <p>Always here to help</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+    <script src="cart.js"></script>
+    <script>
+        function toggleMenu() {
+            document.getElementById('menu').classList.toggle('open');
+            document.querySelector('.hamburger').classList.toggle('active');
+        }
+        function handleLogin() {
+            const email = document.querySelector('.form input[type="email"]').value;
+            const pass = document.querySelector('.form input[type="password"]').value;
+            if (!email || !pass) { alert('Please fill in all fields.'); return; }
+            alert('Login successful! Welcome back.');
+        }
+        updateNavCart();
+    </script>
+</body>
+<footer class="footer">
+        <p>&copy; 2025 Acer Philippines. All rights reserved.</p>
+</footer>
+</html>
